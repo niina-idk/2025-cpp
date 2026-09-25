@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/sorting_example.dir/link.d CMakeFiles/sorting_example.dir/examples/main.cpp.o -o sorting_example  -Wl,-rpath,/mnt/c/users/niina/source/repos/SortingLibrary/build-linux/lib lib/libSortingLibrary.so

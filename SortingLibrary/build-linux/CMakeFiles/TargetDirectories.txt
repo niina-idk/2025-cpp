@@ -1,0 +1,4 @@
+/mnt/c/users/niina/source/repos/SortingLibrary/build-linux/CMakeFiles/SortingLibrary.dir
+/mnt/c/users/niina/source/repos/SortingLibrary/build-linux/CMakeFiles/sorting_example.dir
+/mnt/c/users/niina/source/repos/SortingLibrary/build-linux/CMakeFiles/edit_cache.dir
+/mnt/c/users/niina/source/repos/SortingLibrary/build-linux/CMakeFiles/rebuild_cache.dir
